@@ -18,6 +18,7 @@ jobs:
             unzip -q "$z" -d "$tmp"
             entries=("$tmp"/*)
             if [ ${#entries[@]} -eq 1 ] && [ -d "${entries[0]}" ]; then src="${entries[0]}"; else src="$tmp"; fi
+            rm -rf "$src/.github/workflows"
             cp -a "$src"/. .
             git rm -q "$z"
           done
