@@ -1,0 +1,40 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# local test passes (QR tokens for the hosted database) and secrets / real attendee data
+test-passes/
+.playwright-mcp/
+.vercel
+.env.local
+.env.*.local
+*.csv
+scripts/people.local.json
+supabase/campus.local/
+
+# local QA work (attack scripts, findings, runbooks) lives on the local qa/extensive branch only
+/qa/
+
+# files kept on the desktop only (old plans, one-off runbooks, previous notes)
+/_local/
